@@ -12,7 +12,7 @@
 
 <br><br>
 
-Second-year **Computer Science student** at **An-Najah National University**,  
+Third-year **Computer Science student** at **An-Najah National University**,  
 focused on growing into an **AI Engineer**.
 
 I enjoy turning ideas into practical software while building strong foundations in
@@ -39,19 +39,19 @@ artificial intelligence, full-stack development, and DevOps.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/BaraaMasri28/YallaMarket">YallaMarket</a></h3>
+      <h3><a href="https://github.com/BaraaMasri99/YallaMarket">YallaMarket</a></h3>
       <p>A bilingual Arabic/English marketplace with authentication, shopping, checkout, and admin features.</p>
       <p><code>React</code> <code>Express.js</code> <code>Tailwind CSS</code> <code>SQLite</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/BaraaMasri28/Devops-Project">DevOps Project</a></h3>
+      <h3><a href="https://github.com/BaraaMasri99/Devops-Project">DevOps Project</a></h3>
       <p>A restaurant recommendation system built around an automated CI/CD workflow and containerized deployment.</p>
       <p><code>Docker</code> <code>Jenkins</code> <code>CI/CD</code> <code>Linux</code></p>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3><a href="https://github.com/BaraaMasri28/orphanage-center-frontend">Orphan Center Platform</h3>
+      <h3><a href="https://github.com/BaraaMasri99/orphanage-center-frontend">Orphan Center Platform</a></h3>
       <p>Contributed to a full-stack platform for an orphan center, working across the user interface, server-side application, and database.</p>
       <p><code>MongoDB</code> <code>Express.js</code> <code>React</code> <code>Node.js</code></p>
     </td>
