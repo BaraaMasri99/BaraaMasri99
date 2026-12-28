@@ -39,6 +39,14 @@ artificial intelligence, full-stack development, and DevOps.
 <table>
   <tr>
     <td colspan="2" valign="top">
+      <h3><a href="https://github.com/ML-Health-Access/West-Bank-Emergency-Health-Access">West Bank Emergency Health Access</a></h3>
+      <p>A machine learning and GIS research prototype that maps emergency facilities, estimates travel times, simulates road closures, and predicts barriers to healthcare access. A team project of five, where I worked on data preparation and analysis, the Naive Bayes model, and the Data Explorer page.</p>
+      <p><code>Python</code> <code>Machine Learning</code> <code>scikit-learn</code> <code>GIS</code> <code>Streamlit</code></p>
+      <p><a href="https://west-bank-emergency-health-access.streamlit.app/">Live demo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3><a href="https://github.com/BaraaMasri99/spatio-temporal-news-search">Spatio-Temporal News Search</a></h3>
       <p>A search engine for 21,578 Reuters articles that ranks results by keywords, meaning, time, and place. A team project of three, where I worked mainly on search ranking, text embeddings, and the REST API.</p>
       <p><code>Python</code> <code>Elasticsearch</code> <code>NLP</code> <code>Semantic Search</code> <code>FastAPI</code> <code>Docker</code></p>
