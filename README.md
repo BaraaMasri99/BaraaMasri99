@@ -38,6 +38,13 @@ artificial intelligence, full-stack development, and DevOps.
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/BaraaMasri99/spatio-temporal-news-search">Spatio-Temporal News Search</a></h3>
+      <p>A search engine for 21,578 Reuters articles that ranks results by keywords, meaning, time, and place. A team project of three, where I worked mainly on search ranking, text embeddings, and the REST API.</p>
+      <p><code>Python</code> <code>Elasticsearch</code> <code>NLP</code> <code>Semantic Search</code> <code>FastAPI</code> <code>Docker</code></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/BaraaMasri99/YallaMarket">YallaMarket</a></h3>
       <p>A bilingual Arabic/English marketplace with authentication, shopping, checkout, and admin features.</p>
