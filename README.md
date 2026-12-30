@@ -1,5 +1,7 @@
+<h1 align="center">Baraa Masri</h1>
+
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Baraa Masri: a small figure on a high wall with open arms, under a blue sky with clouds and birds" />
+  <img src="https://media.tenor.com/ZyO0u0C7-ccAAAAC/armin-eren.gif" width="498" alt="Eren and Armin from Attack on Titan sit and talk under a wide blue sky with moving clouds" />
 </p>
 
 I'm a third-year **Computer Science student (AI track)** at **An-Najah National University** in Nablus, Palestine. I build machine learning and search projects with Python, and I like taking them all the way to something people can open and use.
