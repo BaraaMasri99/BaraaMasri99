@@ -1,102 +1,53 @@
-<div align="center">
-
-# Hi, I'm Baraa Masri
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+intelligence%2C+one+commit+at+a+time.;Computer+Science+student+exploring+AI.;Learning.+Building.+Improving." alt="Typing SVG" />
-</a>
-
-<br>
-
-<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExOWZpYmp4Nng2OXdzdWo3MmNyczl2d3QzaXE0YWtncm94Y3VhOGh5MCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/phwcO1vmJhqTrwKp2h/giphy.gif" width="300" alt="Universe" />
-
-<br><br>
-
-Third-year **Computer Science student** at **An-Najah National University**,  
-focused on growing into an **AI Engineer**.
-
-I enjoy turning ideas into practical software while building strong foundations in
-artificial intelligence, full-stack development, and DevOps.
-
-<br>
-
-## What I'm Exploring
-
-`Artificial Intelligence` · `Machine Learning` · `Software Engineering` · `DevOps`
-
-<br>
-
-## Tools & Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,react,nodejs,express,mongodb,tailwind,sqlite,docker,jenkins,linux,git,github&perline=7" alt="Python, JavaScript, React, Node.js, Express, MongoDB, Tailwind CSS, SQLite, Docker, Jenkins, Linux, Git, and GitHub" />
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Baraa Masri: a small figure on a high wall with open arms, under a blue sky with clouds and birds" />
 </p>
 
-<br>
+I'm a third-year **Computer Science student (AI track)** at **An-Najah National University** in Nablus, Palestine. I build machine learning and search projects with Python, and I like taking them all the way to something people can open and use.
 
-## Selected Projects
+**I'm looking for an AI or software internship in summer 2027.**
 
-<table>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3><a href="https://github.com/ML-Health-Access/West-Bank-Emergency-Health-Access">West Bank Emergency Health Access</a></h3>
-      <p>A machine learning and GIS research prototype that maps emergency facilities, estimates travel times, simulates road closures, and predicts barriers to healthcare access. A team project of five, where I worked on data preparation and analysis, the Naive Bayes model, and the Data Explorer page.</p>
-      <p><code>Python</code> <code>Machine Learning</code> <code>scikit-learn</code> <code>GIS</code> <code>Streamlit</code></p>
-      <p><a href="https://west-bank-emergency-health-access.streamlit.app/">Live demo</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3><a href="https://github.com/BaraaMasri99/spatio-temporal-news-search">Spatio-Temporal News Search</a></h3>
-      <p>A search engine for 21,578 Reuters articles that ranks results by keywords, meaning, time, and place. A team project of three, where I worked mainly on search ranking, text embeddings, and the REST API.</p>
-      <p><code>Python</code> <code>Elasticsearch</code> <code>NLP</code> <code>Semantic Search</code> <code>FastAPI</code> <code>Docker</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/BaraaMasri99/YallaMarket">YallaMarket</a></h3>
-      <p>A bilingual Arabic/English marketplace with authentication, shopping, checkout, and admin features.</p>
-      <p><code>React</code> <code>Express.js</code> <code>Tailwind CSS</code> <code>SQLite</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/BaraaMasri99/Devops-Project">DevOps Project</a></h3>
-      <p>A restaurant recommendation system built around an automated CI/CD workflow and containerized deployment.</p>
-      <p><code>Docker</code> <code>Jenkins</code> <code>CI/CD</code> <code>Linux</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3><a href="https://github.com/BaraaMasri99/orphanage-center-frontend">Orphan Center Platform</a></h3>
-      <p>Contributed to a full-stack platform for an orphan center, working across the user interface, server-side application, and database.</p>
-      <p><code>MongoDB</code> <code>Express.js</code> <code>React</code> <code>Node.js</code></p>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://www.linkedin.com/in/baraamasri/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:baraamasri2006@gmail.com"><img src="https://img.shields.io/badge/Email-1F6FB5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://x.com/BaraaMasri_"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+</p>
 
-<br>
+## AI projects
 
-<br>
+### [West Bank Emergency Health Access](https://github.com/ML-Health-Access/West-Bank-Emergency-Health-Access) · [Live demo](https://west-bank-emergency-health-access.streamlit.app/)
 
-## GitHub Streak
+Which families would struggle to reach emergency care, and what happens when a road closes? This research prototype maps emergency facilities, estimates travel times, simulates road closures and predicts who has difficult access.
 
-<img src="https://streak-stats.demolab.com?user=BaraaMasri99&theme=transparent&hide_border=true&ring=36BCF7&fire=36BCF7&currStreakLabel=36BCF7" alt="GitHub Streak" />
+- **Result:** we compared five models. The best one, an SVM, reached **80% accuracy** and **0.87 ROC AUC** on a held-out test set of synthetic household data.
+- **My part** (team of five): data preparation and analysis, the Naive Bayes model, and the Data Explorer page.
+- `Python` `scikit-learn` `XGBoost` `GIS` `Streamlit`
 
-<br>
+### [Spatio-Temporal News Search](https://github.com/BaraaMasri99/spatio-temporal-news-search)
 
-## Let's Connect
+Search 21,578 Reuters articles by **what** happened, **when** and **where**. One ranking combines keywords, meaning, time and distance.
 
-<a href="https://www.linkedin.com/in/baraamasri/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://x.com/BaraaMasri_">
-  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-</a>
-<a href="mailto:baraamasri2006@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+- **Result:** place detection reached **0.89 F1** on 500 articles, and autocomplete still finds *cocoa* when you type *cocao*.
+- **My part** (team of three): search ranking, text embeddings and the REST API.
+- `Python` `Elasticsearch` `FastAPI` `spaCy` `sentence-transformers` `Docker`
 
-<br><br>
+## Web and DevOps projects
 
-<sub>Always learning. Always building.</sub>
+- **[YallaMarket](https://github.com/BaraaMasri99/YallaMarket)** · [Live demo](https://yalla-market-62jk.vercel.app/)<br>
+  A marketplace in Arabic and English with accounts, cart, checkout and an admin panel. I was Scrum Master in a team of three and worked on the frontend, backend and testing.<br>
+  `React` `Express.js` `Tailwind CSS` `SQLite`
+- **[DevOps Project](https://github.com/BaraaMasri99/Devops-Project)**<br>
+  A restaurant recommendation site that is built, tested and deployed automatically.<br>
+  `Docker` `Jenkins` `CI/CD` `Linux`
+- **[Orphan Center Platform](https://github.com/BaraaMasri99/orphanage-center-frontend)**<br>
+  A full-stack platform for an orphan center. I worked on the interface, server and database.<br>
+  `MongoDB` `Express.js` `React` `Node.js`
 
-</div>
+## Tools
+
+**AI and data**
+
+<img src="https://skillicons.dev/icons?i=python,sklearn,fastapi,elasticsearch,cpp" alt="Python, scikit-learn, FastAPI, Elasticsearch and C++" />
+
+**Web and DevOps**
+
+<img src="https://skillicons.dev/icons?i=js,react,nodejs,express,tailwind,mongodb,sqlite,docker,jenkins,linux,git" alt="JavaScript, React, Node.js, Express, Tailwind CSS, MongoDB, SQLite, Docker, Jenkins, Linux and Git" />
