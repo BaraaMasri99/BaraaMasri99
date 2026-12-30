@@ -12,7 +12,7 @@ I'm a third-year **Computer Science student (AI track)** at **An-Najah National 
   <a href="https://www.linkedin.com/in/baraamasri/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:baraamasri2006@gmail.com"><img src="https://img.shields.io/badge/Email-1F6FB5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://x.com/BaraaMasri_"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://discord.com/users/1464526573062586378"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a> <code>baraamasri99</code>
+  <a href="https://discord.com/users/1464526573062586378"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 </p>
 
 ## AI projects
