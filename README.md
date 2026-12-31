@@ -41,9 +41,9 @@ Search 21,578 Reuters articles by **what** happened, **when** and **where**. One
 - **[DevOps Project](https://github.com/BaraaMasri99/Devops-Project)**<br>
   A restaurant recommendation site that is built, tested and deployed automatically.<br>
   `Docker` `Jenkins` `CI/CD` `Linux`
-- **[Orphan Center Platform](https://github.com/BaraaMasri99/orphanage-center-frontend)**<br>
+- **[Orphan Center Platform](https://github.com/basel-lefdawy/OrphanCenter-backend)**<br>
   A full-stack platform for an orphan center. I worked on the interface, server and database.<br>
-  `MongoDB` `Express.js` `React` `Node.js`
+  `React` `Node.js` `Express.js` `MySQL`
 
 ## Tools
 
