@@ -25,7 +25,7 @@ Which families would struggle to reach emergency care, and what happens when a r
 - **My part** (team of five): data preparation and analysis, the Naive Bayes model, and the Data Explorer page.
 - `Python` `scikit-learn` `XGBoost` `GIS` `Streamlit`
 
-### [Spatio-Temporal News Search](https://github.com/BaraaMasri99/spatio-temporal-news-search)
+### [Spatio-Temporal News Search](https://github.com/BaraaMasri99/spatio-temporal-news-search) · [Live demo](https://baraamasri99.github.io/spatio-temporal-news-search/)
 
 Search 21,578 Reuters articles by **what** happened, **when** and **where**. One ranking combines keywords, meaning, time and distance.
 
